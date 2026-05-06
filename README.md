@@ -1,5 +1,7 @@
 # Grid Sizing
 
+web link https://karanjthakur.github.io/grid-sizing/
+
 This folder contains a small set of CSS Grid demos that show how different sizing functions behave in practice.
 
 ## What’s Included
